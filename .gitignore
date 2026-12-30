@@ -1,0 +1,157 @@
+
+# ==========================================
+# Python
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyd
+*.egg
+*.egg-info/
+.eggs/
+wheels/
+build/
+dist/
+pip-wheel-metadata/
+share/python-wheels/
+*.manifest
+*.spec
+
+# ==========================================
+# Virtual Environments
+# ==========================================
+venv/
+env/
+ENV/
+.venv/
+.python-version
+
+# ==========================================
+# Django
+# ==========================================
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# Static and media files (generated)
+staticfiles/
+media/
+
+# ==========================================
+# Environment Variables & Secrets
+# ==========================================
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+secrets/
+credentials/
+service-account*.json
+
+# ==========================================
+# Testing & Coverage
+# ==========================================
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.pytest_cache/
+.hypothesis/
+test-results/
+coverage.xml
+nosetests.xml
+junit.xml
+
+# ==========================================
+# Type Checking & Linting
+# ==========================================
+.mypy_cache/
+.dmypy.json
+.pyre/
+.pytype/
+.ruff_cache/
+.pyright/
+
+# ==========================================
+# IDEs & Editors
+# ==========================================
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+*.swp
+*.swo
+*~
+
+# ==========================================
+# Operating System
+# ==========================================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ==========================================
+# Jupyter Notebook
+# ==========================================
+.ipynb_checkpoints/
+profile_default/
+ipython_config.py
+
+# ==========================================
+# Celery
+# ==========================================
+celerybeat-schedule
+celerybeat.pid
+
+# ==========================================
+# Redis
+# ==========================================
+dump.rdb
+appendonly.aof
+
+# ==========================================
+# Docker
+# ==========================================
+.docker/
+
+# ==========================================
+# Documentation
+# ==========================================
+site/
+
+# ==========================================
+# Package Managers
+# ==========================================
+poetry.lock.tmp
+.pdm-python
+.pdm-build/
+__pypackages__/
+
+# ==========================================
+# Logs & Temporary Files
+# ==========================================
+logs/
+tmp/
+temp/
+*.tmp
+*.bak
+*.old
+
+# ==========================================
+# Django Migration Rules
+# ==========================================
+# DO NOT ignore migration files.
+# Django migrations must be committed.
+# Keep __init__.py and migration files in Git.
+
+# ==========================================
+# Local Development
+# ==========================================
+.idea/
+.vagrant/
+.cache/
