@@ -93,6 +93,16 @@ AUTH_PASSWORD_VALIDATORS = [
     },
 ]
 
+# simple jwt auth
+from datetime import timedelta
+
+SIMPLE_JWT = {
+    "ACCESS_TOKEN_LIFETIME": timedelta(minutes=15),
+    "REFRESH_TOKEN_LIFETIME": timedelta(days=7),
+    "ROTATE_REFRESH_TOKENS": True,       # /refresh/ issues a brand-new refresh token
+    "BLACKLIST_AFTER_ROTATION": True,    # immediately kills the old refresh token
+}
+
 
 # Internationalization
 # https://docs.djangoproject.com/en/6.1/topics/i18n/
